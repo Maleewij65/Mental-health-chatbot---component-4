@@ -1,0 +1,8 @@
+2026-02-25 12:18:32 - WebApp - INFO - Loading saved feature_engineer (with original configuration)...
+2026-02-25 12:18:33 - WebApp - WARNING - Could not load saved feature_engineer: module 'transformers.models.bert.tokenization_bert' has no attribute 'BasicTokenizer'
+2026-02-25 12:18:33 - WebApp - INFO - Creating new FeatureEngineer...
+2026-02-25 12:18:33 - WebApp - WARNING - Models were trained with BERT - setting flag to add dummy BERT features
+2026-02-25 12:18:33 - WebApp - INFO - Initializing Mental Health Detector with ensemble architecture
+2026-02-25 12:18:33 - WebApp - INFO - Target conditions: depression, anxiety, stress, sleep_disturbance, social_withdrawal
+2026-02-25 12:18:33 - WebApp - INFO - Loading models from: C:\Users\user\Documents\GitHub\Mental-Health-prediction-using-social-media-analysis-\models\saved_models
+2026-02-25 12:18:33 - WebApp - INFO - Models loaded successfully
